@@ -14,11 +14,11 @@ x install alacritty
 
 ## Code insight
 
-Total: **29,439** lines of code across **107** files in the top 5 languages.
+Total: **29,437** lines of code across **107** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 25,086 | 1,673 | 4,998 | 88 |
+| Rust | 25,084 | 1,673 | 4,998 | 88 |
 | Svg | 2,871 | 0 | 0 | 6 |
 | Bash | 528 | 0 | 3 | 1 |
 | Glsl | 267 | 55 | 85 | 6 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.17.0` (2026-04-06)
-- **Last commit**: 2026-11-18
+- **Last commit**: 2026-12-01
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 66,417 · **Forks**: 3,716 · **Open issues**: 6,380 · **Contributors**: 464
+- **Stars**: 66,452 · **Forks**: 3,720 · **Open issues**: 6,380 · **Contributors**: 465
 
 ## Totals (cumulative)
 
-- **Releases**: 108 · **Merged PRs**: 1945 · **Open PRs**: 19 · **Closed issues**: 6052 · **Open issues**: 328 · **Commits**: 2499
+- **Releases**: 108 · **Merged PRs**: 1946 · **Open PRs**: 18 · **Closed issues**: 6053 · **Open issues**: 327 · **Commits**: 2500
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 2 | 2 | 10 | 2 | 2 |
-| last60d | 2026-10-02 | 0 | 5 | 7 | 25 | 3 | 5 |
-| 90d | 2026-09-02 | 0 | 6 | 9 | 37 | 4 | 6 |
-| last180d | 2026-06-04 | 0 | 13 | 10 | 73 | 8 | 13 |
-| 360d | 2025-12-06 | 3 | 34 | 12 | 180 | 21 | 32 |
-| last720d | 2024-12-11 | 12 | 120 | 14 | 449 | 40 | 112 |
+| 30d | 2026-11-02 | 0 | 3 | 1 | 9 | 1 | 3 |
+| last60d | 2026-10-03 | 0 | 6 | 6 | 26 | 3 | 6 |
+| 90d | 2026-09-03 | 0 | 7 | 8 | 37 | 4 | 7 |
+| last180d | 2026-06-05 | 0 | 14 | 9 | 74 | 8 | 14 |
+| 360d | 2025-12-07 | 3 | 35 | 10 | 181 | 20 | 33 |
+| last720d | 2024-12-12 | 12 | 121 | 13 | 450 | 39 | 113 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for alacritty lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:08:49Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:46:40Z._
