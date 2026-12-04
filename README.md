@@ -14,15 +14,15 @@ x install alacritty
 
 ## Code insight
 
-Total: **29,437** lines of code across **107** files in the top 5 languages.
+Total: **29,462** lines of code across **107** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 25,084 | 1,673 | 4,998 | 88 |
+| Rust | 25,106 | 1,673 | 5,003 | 88 |
 | Svg | 2,871 | 0 | 0 | 6 |
 | Bash | 528 | 0 | 3 | 1 |
 | Glsl | 267 | 55 | 85 | 6 |
-| Toml | 212 | 1 | 28 | 6 |
+| Toml | 215 | 1 | 28 | 6 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.17.0` (2026-04-06)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-03
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 66,452 · **Forks**: 3,720 · **Open issues**: 6,380 · **Contributors**: 465
+- **Stars**: 66,467 · **Forks**: 3,720 · **Open issues**: 6,381 · **Contributors**: 466
 
 ## Totals (cumulative)
 
-- **Releases**: 108 · **Merged PRs**: 1946 · **Open PRs**: 18 · **Closed issues**: 6053 · **Open issues**: 327 · **Commits**: 2500
+- **Releases**: 108 · **Merged PRs**: 1947 · **Open PRs**: 18 · **Closed issues**: 6054 · **Open issues**: 327 · **Commits**: 2501
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 3 | 1 | 9 | 1 | 3 |
-| last60d | 2026-10-03 | 0 | 6 | 6 | 26 | 3 | 6 |
-| 90d | 2026-09-03 | 0 | 7 | 8 | 37 | 4 | 7 |
-| last180d | 2026-06-05 | 0 | 14 | 9 | 74 | 8 | 14 |
-| 360d | 2025-12-07 | 3 | 35 | 10 | 181 | 20 | 33 |
-| last720d | 2024-12-12 | 12 | 121 | 13 | 450 | 39 | 113 |
+| 30d | 2026-11-04 | 0 | 3 | 1 | 10 | 1 | 4 |
+| last60d | 2026-10-05 | 0 | 7 | 6 | 27 | 3 | 7 |
+| 90d | 2026-09-05 | 0 | 8 | 8 | 38 | 4 | 8 |
+| last180d | 2026-06-07 | 0 | 15 | 9 | 75 | 8 | 15 |
+| 360d | 2025-12-09 | 3 | 36 | 10 | 181 | 20 | 34 |
+| last720d | 2024-12-14 | 12 | 120 | 13 | 447 | 39 | 114 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for alacritty lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:46:40Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:47:03Z._
