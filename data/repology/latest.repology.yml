@@ -1,29 +1,61 @@
-- repo: alpine_3_17
-  subrepo: community
+- repo: crux_38
+  subrepo: contrib
   srcname: alacritty
-  binname: alacritty
   visiblename: alacritty
-  version: 0.11.0
-  origversion: 0.11.0-r0
-  status: outdated
-  summary: cross-platform, GPU-accelerated terminal emulator
+  version: 0.17.0
+  origversion: null
+  status: newest
+  summary: A cross-platform, GPU-accelerated terminal emulator
   maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_17
-  subrepo: community
+    - tbier@posteo.de
+- repo: pld
   srcname: alacritty
-  binname: alacritty-doc
-  visiblename: alacritty-doc
-  version: 0.11.0
-  origversion: 0.11.0-r0
+  visiblename: alacritty
+  version: 0.10.0
+  origversion: 0.10.0-1
   status: outdated
-  summary: cross-platform, GPU-accelerated terminal emulator (documentation)
+- repo: deepin_25
+  subrepo: main
+  srcname: rust-alacritty
+  binnames:
+    - alacritty
+  visiblename: rust-alacritty
+  version: 0.13.2
+  origversion: 0.13.2-2
+  status: outdated
   maintainers:
-    - soeren+alpine@soeren-tempel.net
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - jamessan@debian.org
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: rust-alacritty
+  binnames:
+    - alacritty
+  visiblename: rust-alacritty
+  version: 0.17.0
+  origversion: 0.17.0-2
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - jamessan@debian.org
+  categories:
+    - misc
+- repo: chromebrew
+  srcname: alacritty
+  visiblename: alacritty
+  version: 0.17.0
+  origversion: null
+  status: newest
+  summary: A cross-platform, GPU-accelerated terminal emulator
   licenses:
-    - Apache-2.0
+    - Apache
+- repo: crates_io
+  srcname: alacritty
+  visiblename: alacritty
+  version: 0.17.0
+  origversion: null
+  status: newest
+  summary: A fast, cross-platform, OpenGL terminal emulator
 - repo: aerynos
   srcname: alacritty
   visiblename: alacritty
@@ -34,55 +66,6 @@
   licenses:
     - Apache-2.0
     - MIT
-- repo: alpine_3_17
-  subrepo: community
-  srcname: alacritty
-  binname: alacritty-bash-completion
-  visiblename: alacritty-bash-completion
-  version: 0.11.0
-  origversion: 0.11.0-r0
-  status: outdated
-  summary: Bash completions for alacritty
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - Apache-2.0
-- repo: wikidata
-  srcname: Q94997987
-  visiblename: Alacritty
-  version: 0.17.0
-  origversion: null
-  status: newest
-  summary: terminal emulator
-  licenses:
-    - Apache License 2.0
-    - MIT License
-- repo: alpine_3_17
-  subrepo: community
-  srcname: alacritty
-  binname: alacritty-fish-completion
-  visiblename: alacritty-fish-completion
-  version: 0.11.0
-  origversion: 0.11.0-r0
-  status: outdated
-  summary: Fish completions for alacritty
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_17
-  subrepo: community
-  srcname: alacritty
-  binname: alacritty-zsh-completion
-  visiblename: alacritty-zsh-completion
-  version: 0.11.0
-  origversion: 0.11.0-r0
-  status: outdated
-  summary: Zsh completions for alacritty
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - Apache-2.0
 - repo: alpine_3_18
   subrepo: community
   srcname: alacritty
@@ -159,6 +142,18 @@
   summary: cross-platform, GPU-accelerated terminal emulator
   maintainers:
     - soeren+alpine@soeren-tempel.net
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_05
+  srcname: alacritty
+  visiblename: alacritty
+  version: 0.15.1
+  origversion: null
+  status: outdated
+  summary: Cross-platform, GPU-accelerated terminal emulator
+  maintainers:
+    - brightone@protonmail.com
+    - ramses@well-founded.dev
   licenses:
     - Apache-2.0
 - repo: alpine_3_19
@@ -279,6 +274,135 @@
   licenses:
     - Apache-2.0
 - repo: nix_stable_25_11
+  srcname: alacritty
+  visiblename: alacritty
+  version: 0.16.1
+  origversion: null
+  status: outdated
+  summary: Cross-platform, GPU-accelerated terminal emulator
+  maintainers:
+    - brightone@protonmail.com
+    - ramses@well-founded.dev
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: alacritty
+  binname: alacritty
+  visiblename: alacritty
+  version: 0.14.0
+  origversion: 0.14.0-r0
+  status: outdated
+  summary: cross-platform, GPU-accelerated terminal emulator
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: alacritty
+  binname: alacritty-bash-completion
+  visiblename: alacritty-bash-completion
+  version: 0.14.0
+  origversion: 0.14.0-r0
+  status: outdated
+  summary: Bash completions for alacritty
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: alacritty
+  binname: alacritty-doc
+  visiblename: alacritty-doc
+  version: 0.14.0
+  origversion: 0.14.0-r0
+  status: outdated
+  summary: cross-platform, GPU-accelerated terminal emulator (documentation)
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: alacritty
+  binname: alacritty-fish-completion
+  visiblename: alacritty-fish-completion
+  version: 0.14.0
+  origversion: 0.14.0-r0
+  status: outdated
+  summary: Fish completions for alacritty
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: alacritty
+  binname: alacritty-zsh-completion
+  visiblename: alacritty-zsh-completion
+  version: 0.14.0
+  origversion: 0.14.0-r0
+  status: outdated
+  summary: Zsh completions for alacritty
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: alacritty
+  binname: alacritty
+  visiblename: alacritty
+  version: 0.15.1
+  origversion: 0.15.1-r0
+  status: outdated
+  summary: cross-platform, GPU-accelerated terminal emulator
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: alacritty
+  binname: alacritty-bash-completion
+  visiblename: alacritty-bash-completion
+  version: 0.15.1
+  origversion: 0.15.1-r0
+  status: outdated
+  summary: Bash completions for alacritty
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: alacritty
+  binname: alacritty-doc
+  visiblename: alacritty-doc
+  version: 0.15.1
+  origversion: 0.15.1-r0
+  status: outdated
+  summary: cross-platform, GPU-accelerated terminal emulator (documentation)
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: alacritty
+  binname: alacritty-fish-completion
+  visiblename: alacritty-fish-completion
+  version: 0.15.1
+  origversion: 0.15.1-r0
+  status: outdated
+  summary: Fish completions for alacritty
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_11
   srcname: alacritty-graphics
   visiblename: alacritty
   version: 0.16.1-graphics
@@ -289,284 +413,227 @@
     - surryhill+nix@gmail.com
   licenses:
     - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: alacritty
-  binname: alacritty
-  visiblename: alacritty
-  version: 0.14.0
-  origversion: 0.14.0-r0
-  status: outdated
-  summary: cross-platform, GPU-accelerated terminal emulator
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: alacritty
-  binname: alacritty-bash-completion
-  visiblename: alacritty-bash-completion
-  version: 0.14.0
-  origversion: 0.14.0-r0
-  status: outdated
-  summary: Bash completions for alacritty
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: alacritty
-  binname: alacritty-doc
-  visiblename: alacritty-doc
-  version: 0.14.0
-  origversion: 0.14.0-r0
-  status: outdated
-  summary: cross-platform, GPU-accelerated terminal emulator (documentation)
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: alacritty
-  binname: alacritty-fish-completion
-  visiblename: alacritty-fish-completion
-  version: 0.14.0
-  origversion: 0.14.0-r0
-  status: outdated
-  summary: Fish completions for alacritty
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
+- repo: alpine_3_22
   subrepo: community
   srcname: alacritty
   binname: alacritty-zsh-completion
   visiblename: alacritty-zsh-completion
-  version: 0.14.0
-  origversion: 0.14.0-r0
+  version: 0.15.1
+  origversion: 0.15.1-r0
   status: outdated
   summary: Zsh completions for alacritty
   maintainers:
     - soeren+alpine@soeren-tempel.net
   licenses:
     - Apache-2.0
-- repo: alpine_3_22
+- repo: alpine_3_23
   subrepo: community
   srcname: alacritty
   binname: alacritty
   visiblename: alacritty
-  version: 0.15.1
-  origversion: 0.15.1-r0
+  version: 0.16.1
+  origversion: 0.16.1-r0
   status: outdated
   summary: cross-platform, GPU-accelerated terminal emulator
   maintainers:
     - soeren+alpine@soeren-tempel.net
   licenses:
     - Apache-2.0
-- repo: alpine_3_22
+- repo: alpine_3_23
   subrepo: community
   srcname: alacritty
   binname: alacritty-bash-completion
   visiblename: alacritty-bash-completion
-  version: 0.15.1
-  origversion: 0.15.1-r0
+  version: 0.16.1
+  origversion: 0.16.1-r0
   status: outdated
   summary: Bash completions for alacritty
   maintainers:
     - soeren+alpine@soeren-tempel.net
   licenses:
     - Apache-2.0
-- repo: alpine_3_22
+- repo: alpine_3_23
   subrepo: community
   srcname: alacritty
   binname: alacritty-doc
   visiblename: alacritty-doc
-  version: 0.15.1
-  origversion: 0.15.1-r0
+  version: 0.16.1
+  origversion: 0.16.1-r0
   status: outdated
   summary: cross-platform, GPU-accelerated terminal emulator (documentation)
   maintainers:
     - soeren+alpine@soeren-tempel.net
   licenses:
     - Apache-2.0
-- repo: alpine_3_22
+- repo: alpine_3_23
   subrepo: community
   srcname: alacritty
   binname: alacritty-fish-completion
   visiblename: alacritty-fish-completion
-  version: 0.15.1
-  origversion: 0.15.1-r0
+  version: 0.16.1
+  origversion: 0.16.1-r0
   status: outdated
   summary: Fish completions for alacritty
   maintainers:
     - soeren+alpine@soeren-tempel.net
   licenses:
     - Apache-2.0
-- repo: aur
-  srcname: alacritty-git
-  binname: alacritty-git
-  visiblename: alacritty-git
-  version: 0.18.0.2495.g54214706
-  origversion: 1:0.18.0.2495.g54214706-1
-  status: rolling
+- repo: alpine_3_23
+  subrepo: community
+  srcname: alacritty
+  binname: alacritty-zsh-completion
+  visiblename: alacritty-zsh-completion
+  version: 0.16.1
+  origversion: 0.16.1-r0
+  status: outdated
+  summary: Zsh completions for alacritty
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: alacritty
+  binname: alacritty
+  visiblename: alacritty
+  version: 0.17.0
+  origversion: 0.17.0-r0
+  status: newest
+  summary: cross-platform, GPU-accelerated terminal emulator
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: alacritty
+  binname: alacritty-bash-completion
+  visiblename: alacritty-bash-completion
+  version: 0.17.0
+  origversion: 0.17.0-r0
+  status: newest
+  summary: Bash completions for alacritty
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: alacritty
+  binname: alacritty-doc
+  visiblename: alacritty-doc
+  version: 0.17.0
+  origversion: 0.17.0-r0
+  status: newest
+  summary: cross-platform, GPU-accelerated terminal emulator (documentation)
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - Apache-2.0
+- repo: pclinuxos
+  srcname: alacritty
+  visiblename: alacritty
+  version: 0.15.1
+  origversion: 0.15.1-1pclos2025
+  status: outdated
+  summary: A cross-platform, GPU-accelerated terminal emulator
+  categories:
+    - Terminals
+- repo: alpine_3_24
+  subrepo: community
+  srcname: alacritty
+  binname: alacritty-fish-completion
+  visiblename: alacritty-fish-completion
+  version: 0.17.0
+  origversion: 0.17.0-r0
+  status: newest
+  summary: Fish completions for alacritty
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: alacritty
+  binname: alacritty-zsh-completion
+  visiblename: alacritty-zsh-completion
+  version: 0.17.0
+  origversion: 0.17.0-r0
+  status: newest
+  summary: Zsh completions for alacritty
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: alacritty
+  binname: alacritty
+  visiblename: alacritty
+  version: 0.17.0
+  origversion: 0.17.0-r1
+  status: newest
+  summary: cross-platform, GPU-accelerated terminal emulator
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: alacritty
+  binname: alacritty-bash-completion
+  visiblename: alacritty-bash-completion
+  version: 0.17.0
+  origversion: 0.17.0-r1
+  status: newest
+  summary: Bash completions for alacritty
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: alacritty
+  binname: alacritty-doc
+  visiblename: alacritty-doc
+  version: 0.17.0
+  origversion: 0.17.0-r1
+  status: newest
+  summary: cross-platform, GPU-accelerated terminal emulator (documentation)
+  maintainers:
+    - soeren+alpine@soeren-tempel.net
+  licenses:
+    - Apache-2.0
+- repo: crux_37
+  subrepo: contrib
+  srcname: alacritty
+  visiblename: alacritty
+  version: 0.15.1
+  origversion: null
+  status: outdated
   summary: A cross-platform, GPU-accelerated terminal emulator
   maintainers:
-    - ilovemikael@aur
-  licenses:
-    - Apache
-- repo: alpine_3_22
-  subrepo: community
-  srcname: alacritty
-  binname: alacritty-zsh-completion
-  visiblename: alacritty-zsh-completion
-  version: 0.15.1
-  origversion: 0.15.1-r0
-  status: outdated
-  summary: Zsh completions for alacritty
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: alacritty
-  binname: alacritty
-  visiblename: alacritty
-  version: 0.16.1
-  origversion: 0.16.1-r0
-  status: outdated
-  summary: cross-platform, GPU-accelerated terminal emulator
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: alacritty
-  binname: alacritty-bash-completion
-  visiblename: alacritty-bash-completion
-  version: 0.16.1
-  origversion: 0.16.1-r0
-  status: outdated
-  summary: Bash completions for alacritty
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: alacritty
-  binname: alacritty-doc
-  visiblename: alacritty-doc
-  version: 0.16.1
-  origversion: 0.16.1-r0
-  status: outdated
-  summary: cross-platform, GPU-accelerated terminal emulator (documentation)
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: alacritty
-  binname: alacritty-fish-completion
-  visiblename: alacritty-fish-completion
-  version: 0.16.1
-  origversion: 0.16.1-r0
-  status: outdated
-  summary: Fish completions for alacritty
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: alacritty
-  binname: alacritty-zsh-completion
-  visiblename: alacritty-zsh-completion
-  version: 0.16.1
-  origversion: 0.16.1-r0
-  status: outdated
-  summary: Zsh completions for alacritty
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: alacritty
-  binname: alacritty
-  visiblename: alacritty
-  version: 0.17.0
-  origversion: 0.17.0-r0
-  status: newest
-  summary: cross-platform, GPU-accelerated terminal emulator
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: alacritty
-  binname: alacritty-bash-completion
-  visiblename: alacritty-bash-completion
-  version: 0.17.0
-  origversion: 0.17.0-r0
-  status: newest
-  summary: Bash completions for alacritty
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: alacritty
-  binname: alacritty-doc
-  visiblename: alacritty-doc
-  version: 0.17.0
-  origversion: 0.17.0-r0
-  status: newest
-  summary: cross-platform, GPU-accelerated terminal emulator (documentation)
-  maintainers:
-    - soeren+alpine@soeren-tempel.net
-  licenses:
-    - Apache-2.0
-- repo: artix
-  subrepo: world
-  srcname: alacritty
-  binname: alacritty
-  visiblename: alacritty
-  version: 0.17.0
-  origversion: 0.17.0-1
-  status: newest
-  summary: A cross-platform, GPU-accelerated terminal emulator
-  licenses:
-    - Apache-2.0
-    - MIT
-- repo: alpine_3_24
+    - tbier@posteo.de
+- repo: alpine_3_25
   subrepo: community
   srcname: alacritty
   binname: alacritty-fish-completion
   visiblename: alacritty-fish-completion
   version: 0.17.0
-  origversion: 0.17.0-r0
+  origversion: 0.17.0-r1
   status: newest
   summary: Fish completions for alacritty
   maintainers:
     - soeren+alpine@soeren-tempel.net
   licenses:
     - Apache-2.0
-- repo: alpine_3_24
+- repo: alpine_3_25
   subrepo: community
   srcname: alacritty
   binname: alacritty-zsh-completion
   visiblename: alacritty-zsh-completion
   version: 0.17.0
-  origversion: 0.17.0-r0
+  origversion: 0.17.0-r1
   status: newest
   summary: Zsh completions for alacritty
   maintainers:
@@ -599,6 +666,17 @@
     - soeren+alpine@soeren-tempel.net
   licenses:
     - Apache-2.0
+- repo: chimera
+  subrepo: user
+  srcname: alacritty
+  binname: alacritty-fishcomp
+  visiblename: alacritty-fishcomp
+  version: 0.17.0
+  origversion: 0.17.0-r0
+  status: newest
+  summary: Cross-platform, GPU-accelerated terminal emulator (fish completions)
+  licenses:
+    - MIT OR Apache-2.0
 - repo: alpine_edge
   subrepo: community
   srcname: alacritty
@@ -694,6 +772,30 @@
   licenses:
     - Apache-2.0
     - MIT
+- repo: aur
+  srcname: alacritty-git
+  binname: alacritty-git
+  visiblename: alacritty-git
+  version: 0.18.0.2495.g54214706
+  origversion: 1:0.18.0.2495.g54214706-1
+  status: rolling
+  summary: A cross-platform, GPU-accelerated terminal emulator
+  maintainers:
+    - ilovemikael@aur
+  licenses:
+    - Apache
+- repo: artix
+  subrepo: world
+  srcname: alacritty
+  binname: alacritty
+  visiblename: alacritty
+  version: 0.17.0
+  origversion: 0.17.0-1
+  status: newest
+  summary: A cross-platform, GPU-accelerated terminal emulator
+  licenses:
+    - Apache-2.0
+    - MIT
 - repo: chimera
   subrepo: user
   srcname: alacritty
@@ -725,17 +827,6 @@
   origversion: 0.17.0-r0
   status: newest
   summary: Cross-platform, GPU-accelerated terminal emulator (documentation)
-  licenses:
-    - MIT OR Apache-2.0
-- repo: chimera
-  subrepo: user
-  srcname: alacritty
-  binname: alacritty-fishcomp
-  visiblename: alacritty-fishcomp
-  version: 0.17.0
-  origversion: 0.17.0-r0
-  status: newest
-  summary: Cross-platform, GPU-accelerated terminal emulator (fish completions)
   licenses:
     - MIT OR Apache-2.0
 - repo: chimera
@@ -781,42 +872,6 @@
   origversion: null
   status: newest
   summary: A fast, cross-platform, OpenGL terminal emulator
-- repo: chromebrew
-  srcname: alacritty
-  visiblename: alacritty
-  version: 0.17.0
-  origversion: null
-  status: newest
-  summary: A cross-platform, GPU-accelerated terminal emulator
-  licenses:
-    - Apache
-- repo: crates_io
-  srcname: alacritty
-  visiblename: alacritty
-  version: 0.17.0
-  origversion: null
-  status: newest
-  summary: A fast, cross-platform, OpenGL terminal emulator
-- repo: crux_37
-  subrepo: contrib
-  srcname: alacritty
-  visiblename: alacritty
-  version: 0.15.1
-  origversion: null
-  status: outdated
-  summary: A cross-platform, GPU-accelerated terminal emulator
-  maintainers:
-    - tbier@posteo.de
-- repo: crux_38
-  subrepo: contrib
-  srcname: alacritty
-  visiblename: alacritty
-  version: 0.17.0
-  origversion: null
-  status: newest
-  summary: A cross-platform, GPU-accelerated terminal emulator
-  maintainers:
-    - tbier@posteo.de
 - repo: debian_12
   subrepo: bookworm/main
   srcname: rust-alacritty
@@ -887,32 +942,6 @@
     - jamessan@debian.org
   categories:
     - misc
-- repo: deepin_25
-  subrepo: main
-  srcname: rust-alacritty
-  binnames:
-    - alacritty
-  visiblename: rust-alacritty
-  version: 0.13.2
-  origversion: 0.13.2-2
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - jamessan@debian.org
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: rust-alacritty
-  binnames:
-    - alacritty
-  visiblename: rust-alacritty
-  version: 0.17.0
-  origversion: 0.17.0-2
-  status: newest
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - jamessan@debian.org
-  categories:
-    - misc
 - repo: exherbo
   subrepo: desktop
   srcname: x11-apps/alacritty
@@ -937,38 +966,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - x11-apps
-- repo: fedora_39
-  subrepo: release
-  srcname: rust-alacritty
-  binnames:
-    - alacritty
-    - rust-alacritty-debuginfo
-    - rust-alacritty-debugsource
-  visiblename: rust-alacritty
-  version: 0.12.2
-  origversion: 0.12.2-2.fc39
-  status: legacy
-  summary: Fast, cross-platform, OpenGL terminal emulator
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: updates
-  srcname: rust-alacritty
-  binnames:
-    - alacritty
-    - rust-alacritty-debuginfo
-    - rust-alacritty-debugsource
-  visiblename: rust-alacritty
-  version: 0.13.2
-  origversion: 0.13.2-2.fc39
-  status: outdated
-  summary: Fast, cross-platform, OpenGL terminal emulator
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: rust-alacritty
@@ -985,17 +982,6 @@
     - Apache-2.0
   categories:
     - Unspecified
-- repo: stalix_dev
-  srcname: bin/alacritty
-  binname: bin/alacritty
-  visiblename: bin/alacritty
-  version: 0.17.0
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
 - repo: fedora_40
   subrepo: updates
   srcname: rust-alacritty
@@ -1045,22 +1031,6 @@
   categories:
     - Unspecified
 - repo: fedora_42
-  subrepo: release
-  srcname: rust-alacritty
-  binnames:
-    - alacritty
-    - rust-alacritty-debuginfo
-    - rust-alacritty-debugsource
-  visiblename: rust-alacritty
-  version: 0.15.1
-  origversion: 0.15.1-1.fc42
-  status: legacy
-  summary: Fast, cross-platform, OpenGL terminal emulator
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_42
   subrepo: updates
   srcname: rust-alacritty
   binnames:
@@ -1071,6 +1041,22 @@
   version: 0.16.1
   origversion: 0.16.1-2.fc42
   status: outdated
+  summary: Fast, cross-platform, OpenGL terminal emulator
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: rust-alacritty
+  binnames:
+    - alacritty
+    - rust-alacritty-debuginfo
+    - rust-alacritty-debugsource
+  visiblename: rust-alacritty
+  version: 0.15.1
+  origversion: 0.15.1-1.fc42
+  status: legacy
   summary: Fast, cross-platform, OpenGL terminal emulator
   licenses:
     - Apache-2.0
@@ -1185,15 +1171,34 @@
   categories:
     - x11
 - repo: gentoo
-  srcname: x11-terms/alacritty
-  visiblename: x11-terms/alacritty
+  srcname: gui-terms/alacritty
+  visiblename: gui-terms/alacritty
+  version: 0.17.0
+  origversion: null
+  status: newest
+  summary: GPU-accelerated terminal emulator
+  maintainers:
+    - chutzpah@gentoo.org
+  licenses:
+    - Apache-2.0
+    - BSD-2
+    - BSD
+    - Boost-1.0
+    - CC0-1.0
+    - ISC
+    - MIT
+    - MPL-2.0
+    - Unicode-3.0
+  categories:
+    - gui-terms
+- repo: gentoo
+  srcname: gui-terms/alacritty
+  visiblename: gui-terms/alacritty
   version: "9999"
   origversion: null
   status: rolling
   summary: GPU-accelerated terminal emulator
   maintainers:
-    - contact@kchibisov.com
-    - proxy-maint@gentoo.org
     - chutzpah@gentoo.org
   licenses:
     - Apache-2.0
@@ -1206,17 +1211,15 @@
     - MPL-2.0
     - Unicode-DFS-2016
   categories:
-    - x11-terms
+    - gui-terms
 - repo: gentoo
-  srcname: x11-terms/alacritty
-  visiblename: x11-terms/alacritty
+  srcname: gui-terms/alacritty
+  visiblename: gui-terms/alacritty
   version: 0.16.1
   origversion: null
   status: legacy
   summary: GPU-accelerated terminal emulator
   maintainers:
-    - contact@kchibisov.com
-    - proxy-maint@gentoo.org
     - chutzpah@gentoo.org
   licenses:
     - Apache-2.0
@@ -1229,30 +1232,7 @@
     - MPL-2.0
     - Unicode-3.0
   categories:
-    - x11-terms
-- repo: gentoo
-  srcname: x11-terms/alacritty
-  visiblename: x11-terms/alacritty
-  version: 0.17.0
-  origversion: null
-  status: newest
-  summary: GPU-accelerated terminal emulator
-  maintainers:
-    - contact@kchibisov.com
-    - proxy-maint@gentoo.org
-    - chutzpah@gentoo.org
-  licenses:
-    - Apache-2.0
-    - BSD-2
-    - BSD
-    - Boost-1.0
-    - CC0-1.0
-    - ISC
-    - MIT
-    - MPL-2.0
-    - Unicode-3.0
-  categories:
-    - x11-terms
+    - gui-terms
 - repo: gnuguix
   srcname: alacritty
   binname: alacritty
@@ -1290,6 +1270,18 @@
     - jamessan@debian.org
   categories:
     - misc
+- repo: pkgsrc_2026_2
+  srcname: x11/alacritty
+  binname: alacritty
+  visiblename: x11/alacritty
+  version: 0.17.0
+  origversion: null
+  status: newest
+  summary: Cross-platform, GPU-accelerated terminal emulator
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - x11
 - repo: liguros_stable
   srcname: x11-terms/alacritty
   visiblename: x11-terms/alacritty
@@ -1319,75 +1311,6 @@
   version: 0.15.1
   origversion: null
   status: outdated
-  summary: GPU-accelerated terminal emulator
-  maintainers:
-    - contact@kchibisov.com
-    - proxy-maint@gentoo.org
-    - chutzpah@gentoo.org
-  licenses:
-    - Apache-2.0
-    - BSD-2
-    - BSD
-    - Boost-1.0
-    - CC0-1.0
-    - ISC
-    - MIT
-    - MPL-2.0
-    - Unicode-3.0
-  categories:
-    - x11-terms
-- repo: liguros_develop
-  srcname: x11-terms/alacritty
-  visiblename: x11-terms/alacritty
-  version: 0.17.0
-  origversion: null
-  status: newest
-  summary: GPU-accelerated terminal emulator
-  maintainers:
-    - contact@kchibisov.com
-    - proxy-maint@gentoo.org
-    - chutzpah@gentoo.org
-  licenses:
-    - Apache-2.0
-    - BSD-2
-    - BSD
-    - Boost-1.0
-    - CC0-1.0
-    - ISC
-    - MIT
-    - MPL-2.0
-    - Unicode-3.0
-  categories:
-    - x11-terms
-- repo: liguros_develop
-  srcname: x11-terms/alacritty
-  visiblename: x11-terms/alacritty
-  version: "9999"
-  origversion: null
-  status: rolling
-  summary: GPU-accelerated terminal emulator
-  maintainers:
-    - contact@kchibisov.com
-    - proxy-maint@gentoo.org
-    - chutzpah@gentoo.org
-  licenses:
-    - Apache-2.0
-    - BSD-2
-    - BSD
-    - Boost-1.0
-    - CC0-1.0
-    - ISC
-    - MIT
-    - MPL-2.0
-    - Unicode-DFS-2016
-  categories:
-    - x11-terms
-- repo: liguros_develop
-  srcname: x11-terms/alacritty
-  visiblename: x11-terms/alacritty
-  version: 0.16.1
-  origversion: null
-  status: legacy
   summary: GPU-accelerated terminal emulator
   maintainers:
     - contact@kchibisov.com
@@ -1546,31 +1469,18 @@
     - joerg@thalheim.io
   licenses:
     - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: alacritty
-  visiblename: alacritty
-  version: 0.15.1
-  origversion: null
-  status: outdated
-  summary: Cross-platform, GPU-accelerated terminal emulator
-  maintainers:
-    - brightone@protonmail.com
-    - ramses@well-founded.dev
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: alacritty
-  visiblename: alacritty
-  version: 0.16.1
-  origversion: null
-  status: outdated
-  summary: Cross-platform, GPU-accelerated terminal emulator
-  maintainers:
-    - brightone@protonmail.com
-    - ramses@well-founded.dev
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_26_05
+  srcname: alacritty
+  visiblename: alacritty
+  version: 0.17.0
+  origversion: null
+  status: newest
+  summary: Cross-platform, GPU-accelerated terminal emulator
+  maintainers:
+    - ramses@well-founded.dev
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
   srcname: alacritty
   visiblename: alacritty
   version: 0.17.0
@@ -1717,18 +1627,6 @@
   summary: A fast, cross-platform, OpenGL terminal emulator
   maintainers:
     - warofzen1@protonmail.com
-- repo: parabola
-  subrepo: extra
-  srcname: alacritty
-  binname: alacritty
-  visiblename: alacritty
-  version: 0.17.0
-  origversion: 0.17.0-1
-  status: newest
-  summary: A cross-platform, GPU-accelerated terminal emulator
-  licenses:
-    - Apache-2.0
-    - MIT
 - repo: parrot
   subrepo: parrot-updates/main
   srcname: rust-alacritty
@@ -1757,27 +1655,6 @@
     - jamessan@debian.org
   categories:
     - misc
-- repo: pclinuxos
-  srcname: alacritty
-  visiblename: alacritty
-  version: 0.15.1
-  origversion: 0.15.1-1pclos2025
-  status: outdated
-  summary: A cross-platform, GPU-accelerated terminal emulator
-  categories:
-    - Terminals
-- repo: pkgsrc_2026_2
-  srcname: x11/alacritty
-  binname: alacritty
-  visiblename: x11/alacritty
-  version: 0.17.0
-  origversion: null
-  status: newest
-  summary: Cross-platform, GPU-accelerated terminal emulator
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - x11
 - repo: pkgsrc_2026_3
   srcname: x11/alacritty
   binname: alacritty
@@ -1802,12 +1679,6 @@
     - pkgsrc-users@netbsd.org
   categories:
     - x11
-- repo: pld
-  srcname: alacritty
-  visiblename: alacritty
-  version: 0.10.0
-  origversion: 0.10.0-1
-  status: outdated
 - repo: pureos_landing
   subrepo: landing/main
   srcname: rust-alacritty
@@ -1976,6 +1847,17 @@
     - anton@samokhvalov.xyz
   categories:
     - bin
+- repo: stalix_dev
+  srcname: bin/alacritty
+  binname: bin/alacritty
+  visiblename: bin/alacritty
+  version: 0.17.0
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
 - repo: starkos
   subrepo: extra
   srcname: alacritty
@@ -2113,11 +1995,11 @@
   binname: alacritty
   visiblename: alacritty
   version: 0.17.0
-  origversion: 0.17.0_1
+  origversion: 0.17.0_2
   status: newest
   summary: Cross-platform, GPU-accelerated terminal emulator
   maintainers:
-    - abc@pompel.me
+    - void@placeviolette.net
   licenses:
     - Apache-2.0
 - repo: void_x86_64
@@ -2126,11 +2008,11 @@
   binname: alacritty-terminfo
   visiblename: alacritty-terminfo
   version: 0.17.0
-  origversion: 0.17.0_1
+  origversion: 0.17.0_2
   status: newest
   summary: Cross-platform, GPU-accelerated terminal emulator - terminfo data
   maintainers:
-    - abc@pompel.me
+    - void@placeviolette.net
   licenses:
     - Apache-2.0
 - repo: vylen
@@ -2143,3 +2025,13 @@
   summary: A cross-platform, GPU-accelerated terminal emulator
   maintainers:
     - wonkru-dev@proton.me
+- repo: wikidata
+  srcname: Q94997987
+  visiblename: Alacritty
+  version: 0.17.0
+  origversion: null
+  status: newest
+  summary: terminal emulator
+  licenses:
+    - Apache License 2.0
+    - MIT License
