@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 66,536 · **Forks**: 3,735 · **Open issues**: 6,384 · **Contributors**: 468
+- **Stars**: 66,482 · **Forks**: 3,737 · **Open issues**: 6,387 · **Contributors**: 468
 
 ## Totals (cumulative)
 
-- **Releases**: 108 · **Merged PRs**: 1949 · **Open PRs**: 19 · **Closed issues**: 6058 · **Open issues**: 326 · **Commits**: 2503
+- **Releases**: 108 · **Merged PRs**: 1949 · **Open PRs**: 19 · **Closed issues**: 6059 · **Open issues**: 328 · **Commits**: 2503
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 2 | 3 | 10 | 0 | 4 |
-| last60d | 2026-10-15 | 0 | 8 | 6 | 24 | 1 | 8 |
-| 90d | 2026-09-15 | 0 | 10 | 7 | 39 | 2 | 10 |
-| last180d | 2026-06-17 | 0 | 16 | 10 | 73 | 7 | 15 |
-| 360d | 2025-12-19 | 3 | 38 | 11 | 174 | 17 | 34 |
-| last720d | 2024-12-24 | 11 | 118 | 14 | 439 | 38 | 111 |
+| 30d | 2026-11-15 | 0 | 2 | 3 | 11 | 2 | 4 |
+| last60d | 2026-10-16 | 0 | 8 | 6 | 23 | 3 | 8 |
+| 90d | 2026-09-16 | 0 | 10 | 7 | 40 | 4 | 10 |
+| last180d | 2026-06-18 | 0 | 16 | 10 | 71 | 9 | 15 |
+| 360d | 2025-12-20 | 3 | 38 | 11 | 175 | 19 | 34 |
+| last720d | 2024-12-25 | 11 | 118 | 14 | 439 | 40 | 111 |
 
 ## Release assets
 
@@ -84,24 +84,6 @@ Lowest-scoring checks:
 | [Alacritty.svg](https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty.svg) | 16.8 KiB | `other` |
 | [_alacritty](https://github.com/alacritty/alacritty/releases/download/v0.17.0/_alacritty) | 11.0 KiB | `other` |
 
-## Distribution status
-
-Reported by **155** distros on [repology.org](https://repology.org/project/alacritty). **80** are ✅ on the latest upstream release, **62** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.17.0` | ✅ latest |
-| Debian 14 | `0.17.0` | ✅ latest |
-| Debian 13 | `0.15.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.16.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.12.2` | 🪦 legacy |
-| Arch | `0.17.0` | ✅ latest |
-| Fedora rawhide | `0.17.0` | ✅ latest |
-| Nix unstable | `0.17.0` | ✅ latest |
-| Void | `0.17.0` | ✅ latest |
-| Alpine edge | `0.17.0` | ✅ latest |
-| openSUSE Tumbleweed | `0.17.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for alacritty lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `alacritty` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -111,4 +93,4 @@ Install metadata for alacritty lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:23:37Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:30:28Z._

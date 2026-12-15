@@ -48,22 +48,22 @@ x install alacritty
 
 ## 流行度
 
-- **Star**: 66,536 · **Fork**: 3,735 · **开放 issue**: 6,384 · **贡献者**: 468
+- **Star**: 66,482 · **Fork**: 3,737 · **开放 issue**: 6,387 · **贡献者**: 468
 
 ## 累计统计
 
-- **发布数**: 108 · **已合并 PR**: 1949 · **开放 PR**: 19 · **已关闭 issue**: 6058 · **开放 issue**: 326 · **提交数**: 2503
+- **发布数**: 108 · **已合并 PR**: 1949 · **开放 PR**: 19 · **已关闭 issue**: 6059 · **开放 issue**: 328 · **提交数**: 2503
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 2 | 3 | 10 | 0 | 4 |
-| last60d | 2026-10-15 | 0 | 8 | 6 | 24 | 1 | 8 |
-| 90d | 2026-09-15 | 0 | 10 | 7 | 39 | 2 | 10 |
-| last180d | 2026-06-17 | 0 | 16 | 10 | 73 | 7 | 15 |
-| 360d | 2025-12-19 | 3 | 38 | 11 | 174 | 17 | 34 |
-| last720d | 2024-12-24 | 11 | 118 | 14 | 439 | 38 | 111 |
+| 30d | 2026-11-15 | 0 | 2 | 3 | 11 | 2 | 4 |
+| last60d | 2026-10-16 | 0 | 8 | 6 | 23 | 3 | 8 |
+| 90d | 2026-09-16 | 0 | 10 | 7 | 40 | 4 | 10 |
+| last180d | 2026-06-18 | 0 | 16 | 10 | 71 | 9 | 15 |
+| 360d | 2025-12-20 | 3 | 38 | 11 | 175 | 19 | 34 |
+| last720d | 2024-12-25 | 11 | 118 | 14 | 439 | 40 | 111 |
 
 ## Release 资产
 
@@ -84,24 +84,6 @@ x install alacritty
 | [Alacritty.svg](https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty.svg) | 16.8 KiB | `other` |
 | [_alacritty](https://github.com/alacritty/alacritty/releases/download/v0.17.0/_alacritty) | 11.0 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/alacritty) 上共有 **155** 个发行版报告此项目。**80** 个 ✅ 已是最新上游版本，**62** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.17.0` | ✅ latest |
-| Debian 14 | `0.17.0` | ✅ latest |
-| Debian 13 | `0.15.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.16.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.12.2` | 🪦 legacy |
-| Arch | `0.17.0` | ✅ latest |
-| Fedora rawhide | `0.17.0` | ✅ latest |
-| Nix unstable | `0.17.0` | ✅ latest |
-| Void | `0.17.0` | ✅ latest |
-| Alpine edge | `0.17.0` | ✅ latest |
-| openSUSE Tumbleweed | `0.17.0` | ✅ latest |
-
 ## 改进这些数据
 
 alacritty 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `alacritty` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -111,4 +93,4 @@ alacritty 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T15:23:38Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T21:30:29Z._
