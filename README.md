@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 66,485 · **Forks**: 3,738 · **Open issues**: 6,387 · **Contributors**: 468
+- **Stars**: 66,494 · **Forks**: 3,741 · **Open issues**: 6,390 · **Contributors**: 468
 
 ## Totals (cumulative)
 
-- **Releases**: 108 · **Merged PRs**: 1949 · **Open PRs**: 19 · **Closed issues**: 6060 · **Open issues**: 327 · **Commits**: 2503
+- **Releases**: 108 · **Merged PRs**: 1949 · **Open PRs**: 19 · **Closed issues**: 6061 · **Open issues**: 329 · **Commits**: 2503
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 2 | 3 | 12 | 1 | 4 |
-| last60d | 2026-10-17 | 0 | 8 | 6 | 22 | 2 | 8 |
-| 90d | 2026-09-17 | 0 | 10 | 7 | 40 | 3 | 10 |
-| last180d | 2026-06-19 | 0 | 15 | 10 | 71 | 8 | 15 |
-| 360d | 2025-12-21 | 3 | 38 | 11 | 176 | 18 | 34 |
-| last720d | 2024-12-26 | 11 | 118 | 14 | 440 | 39 | 111 |
+| 30d | 2026-11-18 | 0 | 2 | 3 | 13 | 3 | 4 |
+| last60d | 2026-10-19 | 0 | 8 | 6 | 22 | 4 | 8 |
+| 90d | 2026-09-19 | 0 | 10 | 7 | 40 | 5 | 10 |
+| last180d | 2026-06-21 | 0 | 15 | 10 | 72 | 10 | 15 |
+| 360d | 2025-12-23 | 3 | 37 | 11 | 175 | 20 | 34 |
+| last720d | 2024-12-28 | 11 | 116 | 14 | 440 | 41 | 111 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for alacritty lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:14:08Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:20:10Z._
